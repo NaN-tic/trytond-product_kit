@@ -90,3 +90,15 @@ msgstr "Producto del kit"
 msgctxt "view:product.kit.line:"
 msgid "Kit Lines"
 msgstr "Líneas del kit"
+
+msgctxt "model:ir.message,text:recursive_kits"
+msgid "You can not create recursive kits!"
+msgstr "¡No puedes crear kits recursivos!"
+
+msgctxt "model:product.kit.line,string:"
+msgid "Product Kit Line"
+msgstr "Producto del kit"
+
+msgctxt "view:product.product:"
+msgid "Kit"
+msgstr "Kit"
